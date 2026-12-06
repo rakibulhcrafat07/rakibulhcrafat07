@@ -9,7 +9,8 @@ Focused on **SOC operations, Digital Forensics & Incident Response (DFIR) and VA
 - **SOC & SIEM:** Wazuh, Microsoft Sentinel, Defender XDR, KQL
 - **DFIR:** disk & memory forensics, Windows event log and PCAP analysis
 - **VAPT:** Nmap, Nessus, Burp Suite, OWASP Top 10
-- **Networking & mail security:** MikroTik, BGP, Zimbra/Carbonio
+- **Networking:** MikroTik, BGP, VPN, fiber/GPON, VoIP
+- **Mail server operations:** Zimbra, Carbonio, Stalwart on RHEL/Ubuntu
 
 ## 📂 Featured labs
 
@@ -18,6 +19,8 @@ Focused on **SOC operations, Digital Forensics & Incident Response (DFIR) and VA
 | [Blue-Team-SOC-DFIR-Incident-Response-Lab](https://github.com/rakibulhcrafat07/Blue-Team-SOC-DFIR-Incident-Response-Lab) | SOC & SIEM, DFIR, incident response, cybercrime investigation |
 | [Microsoft-Sentinel-M365-Security-Lab-SC200](https://github.com/rakibulhcrafat07/Microsoft-Sentinel-M365-Security-Lab-SC200) | Sentinel, Defender XDR, Entra ID, Intune, Purview DLP, Conditional Access |
 | [Red-Team-Penetration-Testing-Lab](https://github.com/rakibulhcrafat07/Red-Team-Penetration-Testing-Lab) | Recon, web exploitation, AD attacks, privilege escalation, mapped to MITRE ATT&CK |
+| [ISP-Network-Operations-Lab](https://github.com/rakibulhcrafat07/ISP-Network-Operations-Lab) | MikroTik & ISP labs: routing, VPN, fiber, GPON, VoIP, troubleshooting runbooks |
+| [RHEL_Ubuntu-Mail-Server-Operations-Lab](https://github.com/rakibulhcrafat07/RHEL_Ubuntu-Mail-Server-Operations-Lab) | Zimbra, Carbonio & Stalwart: deployment, DNS/TLS, hardening, backup, monitoring |
 
 ## 🏅 Certifications
 
