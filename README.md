@@ -20,6 +20,7 @@ Focused on **SOC operations, Digital Forensics & Incident Response (DFIR) and VA
 | [Microsoft-Sentinel-M365-Security-Lab-SC200](https://github.com/rakibulhcrafat07/Microsoft-Sentinel-M365-Security-Lab-SC200) | Sentinel, Defender XDR, Entra ID, Intune, Purview DLP, Conditional Access |
 | [Red-Team-Penetration-Testing-Lab](https://github.com/rakibulhcrafat07/Red-Team-Penetration-Testing-Lab) | Recon, web exploitation, AD attacks, privilege escalation, mapped to MITRE ATT&CK |
 | [ISP-Network-Operations-Lab](https://github.com/rakibulhcrafat07/ISP-Network-Operations-Lab) | MikroTik & ISP labs: routing, VPN, fiber, GPON, VoIP, troubleshooting runbooks |
+| [Hybrid-Cloud-Security-Architecture-Lab](https://github.com/rakibulhcrafat07/Hybrid-Cloud-Security-Architecture-Lab) | AWS + Proxmox VE/Ceph private cloud joined over MikroTik IPsec + BGP: architecture, HA/DR, detection engineering, incident response, Wazuh SIEM |
 | [RHEL_Ubuntu-Mail-Server-Operations-Lab](https://github.com/rakibulhcrafat07/RHEL_Ubuntu-Mail-Server-Operations-Lab) | Zimbra, Carbonio & Stalwart: deployment, DNS/TLS, hardening, backup, monitoring |
 
 ## 🏅 Certifications
